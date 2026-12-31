@@ -3,7 +3,7 @@
 **Pixel-art action RPG and its editor, for Unity 6**
 
 Pixel Action RPG Maker is a complete action RPG and the editor to turn it into your own. Sweep up crowds of foes with magic and weapons,
-gather the gear they drop, and change everything in one window without code.
+gather the gear they drop, tune everything in one window, and build your own ideas on top in C#.
 
 ![A fight in the sample game Emberfall](assets/images/fight.png)
 
